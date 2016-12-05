@@ -1,0 +1,1 @@
+Class to define the different shaders from the application.
